@@ -1,1 +1,50 @@
-{"schema":"aurum.releases.v1","articles":[]}
+{
+  "schema": "aurum.releases.v1",
+  "articles": [
+    {
+      "id": "AB-MV-20261130-1937-PROOF-LOTS",
+      "slug": "1937-gold-proof-set-and-half-sovereign-auction",
+      "status": "published",
+      "title": "A 1937 gold proof set comes to auction. What can the next lot tell you?",
+      "description": "Two consecutive lots in the 8 December auction show what the case and the grading holder can tell a collector about a 1937 gold proof.",
+      "category": "Auction analysis",
+      "byline": "Eleanor Vale, Aurum Correspondent",
+      "published_at": "2026-11-30T08:20:23Z",
+      "modified_at": "2026-11-30T08:20:23Z",
+      "image": "/aurum-1937-auction-notes.png",
+      "image_alt": "1937 auction notes: lot 178 is four gold proofs in the original case. Lot 179 is a single half-sovereign catalogued as NGC PF64 Cameo.",
+      "image_caption": "Two lots from the 8 December catalogue, compared. Graphic: Aurum Bullion Plc.",
+      "sections": [
+        {
+          "text": "Two half-sovereigns struck for George VI’s coronation will come up for sale in consecutive lots on Tuesday 8 December. One sits in its original case alongside three larger gold coins. The other has a grading holder to itself. The Sovereign Rarities and Royal Mint auction begins at 10am UK time."
+        },
+        {
+          "heading": "Look past the case",
+          "text": "Lot 178 contains the five-pound piece, two-pound piece, sovereign and half-sovereign. Each has Humphrey Paget’s portrait of the King, St George and the dragon, and a plain edge. The original case survives, but the four coins have aged differently. The auctioneer notes nicks and scuffs on the five-pound piece and clouding in the flat fields of the sovereign and half-sovereign."
+        },
+        {
+          "text": "If you are considering the set, ask to see each coin under angled light. A photograph of the open case tells you how the four pieces sit together. It may tell you very little about a fine mark on one of them."
+        },
+        {
+          "heading": "Read the holder for what it tells you",
+          "text": "Lot 179 is a half-sovereign on its own. The catalogue records an NGC grade of PF64 Cameo for that particular coin. The grade says nothing about the surface of the half-sovereign in lot 178. Check each coin’s own record and look at the photographs before treating the two examples as comparable."
+        },
+        {
+          "text": "Write down the date, denomination, condition and presentation before choosing a sale to compare. If you are interested in just the half-sovereign, start by looking for another individual 1937 proof in comparable condition. Dividing a set into four equal parts tells you nothing about what any one piece sold for."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Sovereign Rarities: lot 178, 1937 four-coin gold proof set",
+          "url": "https://www.easyliveauction.com/catalogue/lot/4a04e606bdb7d54dceae16b03aaf0cb6/0af8d24542e81eb9357e7ef448a6646f/sovereign-rarities-the-royal-mint-auction-xxiv-lot-178/",
+          "note": "Auction date, four denominations, original case and condition notes. Checked 30 November 2026."
+        },
+        {
+          "name": "Sovereign Rarities: lot 179, 1937 gold proof half-sovereign",
+          "url": "https://www.easyliveauction.com/catalogue/lot/3e908a2c6fd527c361fbc66b04073dd6/0af8d24542e81eb9357e7ef448a6646f/sovereign-rarities-the-royal-mint-auction-xxiv-lot-179/",
+          "note": "Auction date, issue details and the catalogue’s NGC grade. Checked 30 November 2026."
+        }
+      ]
+    }
+  ]
+}
