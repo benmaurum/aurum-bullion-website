@@ -1,15 +1,55 @@
 {
-  "updated_at": "2026-12-02T04:27:39.423912+00:00",
+  "updated_at": "2026-12-02T13:04:45.650565+00:00",
   "timezone_display": "Europe/London",
   "target_per_category_per_day": 2,
   "stories": [
     {
       "category": "etf",
       "category_label": "GOLD ETFs",
-      "headline": "Bitcoin Demand Is 331,000 BTC in the Red Despite Rising Whale Balances - TradingView",
-      "source": "TradingView",
-      "published_at": "2026-12-02T03:50:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQd052ckZuN1RHcVF2QXJQcFRpTzlQc1pOTms0OWtpS1RjV05qdFByd05HTndad3UwQTM3cXZCNXVaQWZUWXk3SlU0X091QUFtS0Q0TFU5OHNJM1AtcEdIZDdyVERXZEpUZFF0VHlOZ3dTWVlNWE5lTzlPblM0SlFKZENUUTB5WnQ4VE5vY3U4eU1LSG94Q1FjUDY1X1h4TTMydERscnVNYS1NWmdtb1JyM2I4VUNXZ0pwYnB0NGpXX3BFczVvek0w?oc=5"
+      "headline": "U.S. ETF inflows hit $202B for second straight month as equity demand holds - InvestmentNews",
+      "source": "InvestmentNews",
+      "published_at": "2026-12-02T11:41:24+00:00",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQd182NEJ3VndUaHYzdVR4VGpyUDVBQ0lBS2E4emFQVGxvMHJCRjlmS21fWmp3Q2dKNVh1SGRjTzduRjB2cWtHQ254WWVNcDRRX3FZRDQyYXl4V3dlREd2WnFJeS1NcWVfbGs0T1o2b3d0NjNhSlo5SFkxQUxqQXFfaWhSSVZUUFo4eHo2VVZrSnhOWG1Fa0IxTURUYkZuZ2tMbzNxMk84ZURXdF9IVENqSFhhX0tMUDQ?oc=5"
+    },
+    {
+      "category": "breaking",
+      "category_label": "BREAKING NEWS",
+      "headline": "Gold holds above $3,600, Fed rate hike bets keep gains in check - FXStreet",
+      "source": "FXStreet",
+      "published_at": "2026-12-02T11:05:24+00:00",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWi1Fek1mUlp5T3NFWDVMNVNyTFZadjV1bnU1a0ZydjA4ejhxYTR5d2pDd2t2T2cwcEhMQXl2NldTVEVfa3RLeHBncWlYTGpzNkRZU3B1Ql92Zm9CTUVJTFVHWWtSSkJGSTFCV1hBV1NfV21uZTZZaThjYUV4LW50MlFhSlh3MWpoVHppQk5OaDk5MHdfdDhkVkFtVFhseXlRb1gxRHpQMA?oc=5"
+    },
+    {
+      "category": "rates",
+      "category_label": "ECONOMY & RATES",
+      "headline": "Gold Recovers from Early Losses as Markets Price In Further Federal Reserve Rate Increases - Yahoo Finance UK",
+      "source": "Yahoo Finance UK",
+      "published_at": "2026-12-02T10:18:43+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVnR2NHBLU1Ezdk5Oc1NtUExURWh0RUlWUU1idnRCejdlREhfRU9HT0VGZkxqaEE2Sk0zckFpUG1NVDIyZmNTbVZXSXlIeUdJZThQV0pZQ3dpMnAwZzBPWGZWR1ZRUkhaUjBaVndSYjZ0WWw5Z0pfMWR4dXUwTGFlQWF2ZTBhNktmRWpB?oc=5"
+    },
+    {
+      "category": "geo",
+      "category_label": "GEOPOLITICS",
+      "headline": "Gold extends fragile recovery beyond $3,600 on softer USD; not out of the woods yet - FXStreet",
+      "source": "FXStreet",
+      "published_at": "2026-12-02T08:53:59+00:00",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOXlCbXpMdWdtVGpVaE9nSGdxMWl4aGhzZ1VnTjFBdnoyTVZjRlJ0Y2o1U3hrN05iMVUxR3JmUkh6dTdYQjRSa2UxQTk3WWNuaUN5WGZvbW14ekptSEpsS1ptaUdKY0Y2bTlsNXNNQVZtOGcxSkNKT243alRZSFZEQ2NYYzB6aHpYUXN5akhhc1NkeG9fdjlvSDFfdGVLb2toWmdtYUFfUlFCTHgxTlItS2NSNEY?oc=5"
+    },
+    {
+      "category": "breaking",
+      "category_label": "BREAKING NEWS",
+      "headline": "Gold price forecast: Will prices fall further or rebound after recent losses? These factors can influence rates - Livemint",
+      "source": "Livemint",
+      "published_at": "2026-12-02T08:34:53+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPQXB0a1pyN21zUXMtZWUwOVYxbGh1bEVWS3pXcXI1dUkxd3hLV0VHZlA1XzF1dFRhRGlSWDJDM3BVNDNBLWRQeERHUVpTUTNqV2Y3SG5PNlZhVUNKNWlaaGdyVUpNOWE1SmgwaUljZldReGgwcXBfc09UM3FPU3VtaFRCc2lHSTI4NUo2eEtTa3FnOEZuMjU0TVoyby16T1Z4cmY5Z0JHSlBXUnlkRTEtYjVxb2hnU0phOUZmNTVaMHZub1dDNnhMMXVzYlJOVWhNb1FKZnM3UVVQRDduVzdzZXcxNE5iM0x5Yi1jMEtGVEQ4d9IB9wFBVV95cUxOdlhFX3pFQUh0aWdTSktmMmRzaXp5RjkwRGxVdFlfdDR4UU1mdHIydy1fME1qZFNVU3ZfN2ROTHFfWUJvemhRSmQtVXM0VUVYQ2RTVnZld3Q3V2FrbWE3Rnl6QTZqRTEzRkowNExJUGFSaWNtMlg5djM3RHF4RlhRYkZ5WG9qeDhmaXZrMS15bjRZdDUybUVzZm1ZODFLeHVzUnhpZUEzWjBLenp1VXh3UlI5RWRibGZJTWtlMHNLSGY2ZDJCb2p1YXl2T3ktbndqSVdaVVY4T3oxNGxwZkdPeTg5MG5SN1RTNnRwcXlSOGtpczhmWU13?oc=5"
+    },
+    {
+      "category": "etf",
+      "category_label": "GOLD ETFs",
+      "headline": "Gold price forecast: ETF outflows threaten recovery ahead of US jobs data - Equiti Global",
+      "source": "Equiti Global",
+      "published_at": "2026-12-02T07:30:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSThfS1dYQ1pfNEd0ZlprQVZkTXB0S3RFRk1SbkJOSjJneGsyLU9SNVhlVWVvMi1ad1ZacnNJcWZDdlFMR3oxcU1NemFTZ2ZOUmxtZFI3UVhRNjRqNVNBX0FoX0VQRTJGVEVhTnAyMWpkVTlKc25Mbmx1WTFBaWQ0c2JjZFlIbWoxbS1SQzZuQUtnaU1ScEQxdUFB?oc=5"
     },
     {
       "category": "breaking",
@@ -27,14 +67,6 @@
       "source": "Proactive financial news",
       "published_at": "2026-12-02T00:12:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWnVITkJmbmpWMF9yN1hVdGpLRkw1TFl4ZG45MEdpVDJRQlEzdnBtNEx3bm9lS1B6S2htZ0h3STZHbEI5MERQRS1heTBFMVMtQUVQbXBjaFJzT01VN0M3QzJKV3VoYmw0cUVNajJkR21fcUlPTVl0dlZsN1NydFU2cTQzbHFqVXZHVXNnb1JJeHFDNDFfZ192TUFtTjE2dzZ6UVRGQ0xtNXdiMUtLcUczOGNZSXU2b0xXMGJoMmZHQXJ2N1NkVWVKR09XY1JhT1kxTHVCclBfT2Jub0IzTHhNQ3pR?oc=5"
-    },
-    {
-      "category": "etf",
-      "category_label": "GOLD ETFs",
-      "headline": "Gold price rebound: margin, capex and project timing signals for mine planners - Geomechanics.io",
-      "source": "Geomechanics.io",
-      "published_at": "2026-12-02T00:02:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcHoxX25Wb3EwQkxwNndZV1RQaHFuNVljMUh0MkxmYTRVTkRKTVNzRjVtZGtXYlZWTS1SeThhRno3M0hCRmdheGlIejRKZmFRTGRGeGZhQnhQTkNUUzNaUEFtLTh3LWJxclkzeTVEdEVSS3ZCYnRFdmtCTXY4OGZLYVZlX1p2cXBEbTFxSlB3aElUeXpJQ3FXQUlVbmgtUG5MUHdPaDRkZ1FyUE1KZy1zX0ZNRGtBdElv?oc=5"
     },
     {
       "category": "market",
@@ -56,26 +88,10 @@
     {
       "category": "mint",
       "category_label": "ROYAL MINT",
-      "headline": "Queen Camilla portrait to appear on Royal Mint coins for first time - BBC",
+      "headline": "Queen Camilla to appear on Royal Mint coins for first time - BBC",
       "source": "BBC",
       "published_at": "2026-12-01T22:56:06+00:00",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1sVGxhWTZRZlVkeFdqQnpyaFVUR0JRWlhUdG05ZThIOERHUzdyeUhJZjN4VXV0WnE0dUZLeTFRMzFKdmpOXzRHOFNvakV2aS1lQVktb1Z3T19leUFqVmc?oc=5"
-    },
-    {
-      "category": "geo",
-      "category_label": "GEOPOLITICS",
-      "headline": "India brings more Gold home - FXStreet",
-      "source": "FXStreet",
-      "published_at": "2026-12-01T22:24:28+00:00",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5STFdSME9hUHkxVGxYbjVraE1ERHpPV1B0S0pKdlJHWEZ5WmFCWkppUGxjSU9CLW16ZGxGQkFKVmhIT0puQjZOMEtmYkhzQzBlQ2kyaXBWazMzcGpoelp0Si1TSkJNR2xLS0x1ek0tUU9PZDhVQVVqaDI4eWw2Yzg?oc=5"
-    },
-    {
-      "category": "rates",
-      "category_label": "ECONOMY & RATES",
-      "headline": "Silver Price Prediction December 2026: What the Experts Expect - MoneyMagpie",
-      "source": "MoneyMagpie",
-      "published_at": "2026-12-01T22:16:21+00:00",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcFBodm1qZVpDUXc5SlJ2cC1LV2xjRENEcGsxUjZyNzBCZEhZN2JiOW1TUW94SzVTb0lpLXZ5aU9WdkZBVU1TQWItSlI5LVp5a19iRldhZWV6Mk5pUjhJN2FHTlYwb3ZDeVZCTFFkamNrdFRZNzktb3hMei1kcTljVm01QkdWWVBnb1hzVDRB?oc=5"
     },
     {
       "category": "rates",
@@ -85,14 +101,6 @@
       "published_at": "2026-12-01T22:15:47+00:00",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQemItd1UwVTVLS1lvRkNLOFU0em5yN0lCeGRjeG5sUmhNYWp0R2JsSm5iMm5aem54aHpJRWRGbkVnYkdYMzRMWkM0YVdNM1UtWTVXb1pmdEdkWXFFQWxzWnpDdWxXMEZSRG44eGxVWm1ENDkzcHdBVHRFSnZENUlJaTY4OE1rOEN6X01hRUlXLXY0aVNTZzBfRFdkTzdfQ1p4SFZlcnViZ3lldw?oc=5",
       "subscription": true
-    },
-    {
-      "category": "breaking",
-      "category_label": "BREAKING NEWS",
-      "headline": "Gold Faces Renewed Selling Pressure as US Job Openings Beat Forecasts - Investing.com UK",
-      "source": "Investing.com UK",
-      "published_at": "2026-12-01T22:07:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZko5Q3lNTW1yd2NpbXVjalhKMXl2S1NjSXBJTExCaDVTNDNlSndDUG9jWEFEOVhMcjJXMF9RSk9JblRHcGU4NEwtdTZ2aENwTVhqWkQ4LUN2VThKV09DR0NBTC1ZOXhYVVBEVFQydTV2cUJDRERnTXVsWkRMaHN6YUhURkJIbU40aWJwY0FHdW1TUmxuRWR0bFpqSGRXb3ZPaGl4SWRGU1cwYXAtdWtNMDBjRQ?oc=5"
     },
     {
       "category": "market",
@@ -122,14 +130,6 @@
       "subscription": true
     },
     {
-      "category": "breaking",
-      "category_label": "BREAKING NEWS",
-      "headline": "Gold outlook: resilient dollar caps XAU/USD upside as Fed hikes loom - FOREX.com",
-      "source": "FOREX.com",
-      "published_at": "2026-12-01T18:54:39+00:00",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeUlfNVhhdHh1MFVmSGZHbWJueExVSGp2eDR3cEdGYldSV2hVajJ2dW03b0RVT1JTVkoyOFBrbThKXzNYbFJHRXM1dWZqelhhcGtqMDZGZGc3OEFSV0pPenJDdHdzSUhnZTJrZEJKWU5hVjVhZFRmaVRjZVlzRTlpWFgzVTMzdlNXV0lUaDJCcnNSOENHZ25XQ3pfeWhiMTl2MUFralVYTnFpQThLWUM4MEViSnFONFE4R0stV9IBvAFBVV95cUxQeUlfNVhhdHh1MFVmSGZHbWJueExVSGp2eDR3cEdGYldSV2hVajJ2dW03b0RVT1JTVkoyOFBrbThKXzNYbFJHRXM1dWZqelhhcGtqMDZGZGc3OEFSV0pPenJDdHdzSUhnZTJrZEJKWU5hVjVhZFRmaVRjZVlzRTlpWFgzVTMzdlNXV0lUaDJCcnNSOENHZ25XQ3pfeWhiMTl2MUFralVYTnFpQThLWUM4MEViSnFONFE4R0stVw?oc=5"
-    },
-    {
       "category": "central",
       "category_label": "CENTRAL BANKS",
       "headline": "Who Holds the Most Gold, and Who’s Buying the Most? - Visual Capitalist",
@@ -140,18 +140,18 @@
     {
       "category": "market",
       "category_label": "GOLD MARKET",
-      "headline": "Gold prices rebound as dollar cools, US jobs data and rate expectations drive bullion focus - kalkine.ca",
-      "source": "kalkine.ca",
-      "published_at": "2026-12-01T15:24:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdXZxVEpuTlBta1lNWnBNbDBCZG0zeHY4VFZ2STd0NHVkdTE3TFJuS09RWUlEa1dCeE5Vb04zbHhSMmlWSDNRYkJKNEJROW8xb1Z6S0k3R2FBeVlKY3gzNHU1eFhPdTZvTVNFajBsMHBHTzc3SG8yVnJmRnk5ODI3b1AwQlZWNkoxSjVEZWMwYlUtNVdPR2xibGtQeGotQWdiVk8tMzF4RmxYQ3ZzdkswdlVSZlhYR0I3cVp3eWt4YVBjdG5OcVE?oc=5"
+      "headline": "Gold Price Today: XAU/USD Hovers Near $3,600 as Fed Rate Hike Bets Weigh - Markets.com",
+      "source": "Markets.com",
+      "published_at": "2026-12-01T16:03:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5VZmhjLVUzSFV1bXJ1QThYcWlsLTFfX1lRY3BQRFJIQTF0OEtJWXRzNW1rM29ITktYaDhlWnJDUWpMYU1YdkFQR2k1RjZsclFnUG9Vd2tTS1pPQ1VjT0Vwd0RwS3JtTDAxTTdjaDFR?oc=5"
     },
     {
       "category": "market",
       "category_label": "GOLD MARKET",
-      "headline": "Glitter Bug Gold Buyers Launches Orange County Gold Seller Education Initiative - markets.businessinsider.com",
-      "source": "markets.businessinsider.com",
-      "published_at": "2026-12-01T15:14:11+00:00",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObmhOMDBTSmxGSTdIME1FZWxXRUs5akpLSWNXcnhKOFF6T043NzR6UDNSWExRaUtfOUVYRXI1emJoLW5XMmp3VWF6VDF1Q0drVk1FX3lVVXlmMkY0cWJLMTRwZ2hSWi1URjZvd0pmc1hKY05sMUlEbUQ3Vkt6U0xEemJ5eFE5eXhfWVcteERXbWU0OXV3RHM2U0N4WTVfZTBvdElQOFEyM2tVLTdleUg4bE5oalBVNlRjZC1CT2JZNERyUGo1bndLckIyV3YtNTVmbTlGag?oc=5"
+      "headline": "Gold prices rebound as dollar cools, US jobs data and rate expectations drive bullion focus - kalkine.ca",
+      "source": "kalkine.ca",
+      "published_at": "2026-12-01T15:24:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdXZxVEpuTlBta1lNWnBNbDBCZG0zeHY4VFZ2STd0NHVkdTE3TFJuS09RWUlEa1dCeE5Vb04zbHhSMmlWSDNRYkJKNEJROW8xb1Z6S0k3R2FBeVlKY3gzNHU1eFhPdTZvTVNFajBsMHBHTzc3SG8yVnJmRnk5ODI3b1AwQlZWNkoxSjVEZWMwYlUtNVdPR2xibGtQeGotQWdiVk8tMzF4RmxYQ3ZzdkswdlVSZlhYR0I3cVp3eWt4YVBjdG5OcVE?oc=5"
     },
     {
       "category": "breaking",
@@ -188,6 +188,15 @@
       "url": "https://news.google.com/rss/articles/CBMijANBVV95cUxNcFVSQ2V5UFNvY0tzdWZ2NFNqdUJOb2tuV0F6RTliaklLOHhkUS1hUkJZNmRER3FWd3RSVktFbGp3X3JaNVd4RjlXc1NCYXd5ZlBiNWVESkd0SmF3Y3dlSWJDY3g3NTNoS2UyZ0ItZ0R4aXlkbVZiN1pUVllPWW1Pd0tqc0ZXNmNtNEFoSm5FZVEzNHJWZ29OZHRsVXc3NTZkRUxidUJYYWl1UWV1YmlRbWxPVmNkOF9GZXo2T3pxdGFpUDR6Um5sMnJYQUpFRnY4NlppN1BRMWdOTHJIMVE0dEZPOS1GbFU2SXRSbGZoT3NWc2pEaEQ2a0VKUkZiUWlCdkFWREpaQ1pYYTVReWN0cHBSeU1QZmc3X3V0enhFX3dhS3NJWHRIQkl0aEdEb3JWMVcyWFBoQ3Bnc0wzTGRlLWFwUXhVTFB3d0I5NVNmcDNOX0JKbDdDc25FNk9jb2ZyNTRvLUhyb1YzV0FtbVRocmFIZURKNjB5aUtKX2lXS0k0bDZTcjBOejl6WHPSAZIDQVVfeXFMT19IYUZpanJ3QjhNc0NNbXYtZGlsc0lXRm1wN1cwMDBvM3lHNGxUQWRwRDdFUjVpcFBCQTV0RFdkMllPSjMzZmc4ZkhqZnpadDIyNWQzSjFYZDFvM3czNDdISldiYUlYS3Uxb1NZdWwtNjhHd2dmb1gtNmZMdEgtUVp2NmZMUUFLUWZHOHlydVdRaHNqWGprTGtITzZkWHZfRG1xQXFfNEdtT2JEZXhPbkszS1ZSaFZibUp1SENqSUpyZEx6OHVtcDNMdTc4czM3SERJcmxwMXNPcjVpWkxGeWF5MDBLM3BWUHFTcHJ3ZHhnN3Q3OE1QTWNnX096NnZJRGloeTBNc1FtaDQza3QxdmFhVjZQbG11Nmh1TXF0Vm4ycDBKa1VmRjBJVzFmT3RJLXM5YWpoT0ZUX0ZkYjFZdTAzSzBhQUZudG9ITFB6MG53b2psb0FBMXBkeDRGaXJoMXRzZ3lRejhlenp1TEtXQmFqU3ItTURaVE40bEFJLThDcmVlZnIycjlXeU9HdFFnd0Fn?oc=5"
     },
     {
+      "category": "rates",
+      "category_label": "ECONOMY & RATES",
+      "headline": "BOE’s Breeden Says Another Rate Rise Isn’t Guaranteed - WSJ",
+      "source": "WSJ",
+      "published_at": "2026-12-01T13:56:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcjFwVzNMOUx1RkliN0UtSUpfclE5V0JFdXBJMm01blJaODVUYlBzM25YZGgwMTZNbEZFeDgzWEM4N3BJZVBqU1I3LXpINmdUdXo0aHpScHFFTTBHSUF1UldudDFGb3JTRDRWUERZOGFtZi1KZlVIdGdXSmxBT3oxVE9kaG1NZjFNQzZVdUxiUQ?oc=5",
+      "subscription": true
+    },
+    {
       "category": "coins",
       "category_label": "BRITISH COINS",
       "headline": "Seven Golden Christmas Gift Ideas That Stand the Test of Time - The Manila Times",
@@ -202,6 +211,24 @@
       "source": "Bloomberg.com",
       "published_at": "2026-12-01T12:43:52+00:00",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWGFQZDdKYVIwMUFubWhKSTROcHRhTTVyLWx4N2pjNGFHUkItbV9ZQzZzVzcyamRmVlp4SVp0ZDdfNVVXM2ROWWM0U201WlZBX3RTX3d2XzFLMzFVcU5TaHVkOWJ4RTJQQlFEMUJvbk9Xc2h2SlB0Nmx6bTN0ZHNCU3B4V0dnLTNHU3E4dHQ3b29SdVBDY21GVVVVZ3k4UlM1NENpNUZyaVpiNVJLT2xjWWVB?oc=5",
+      "subscription": true
+    },
+    {
+      "category": "market",
+      "category_label": "GOLD MARKET",
+      "headline": "The real challenge for Pablo Hernández de Cos at ECB - Financial Times",
+      "source": "Financial Times",
+      "published_at": "2026-12-01T12:30:02+00:00",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWUlSWmZabHYwZ2wzZUVDdHFTV1lTUlpoR2o2ZTd1Q1hra1VjZ2EzT2V4aXA1eV9wNFBEWlU3QnF0VnFmX2Y3OXdmVHBkaUZWMmg0VUVSZ1BHeXRjVHN2UGpsYzZ1dlRuQWRIbm4xOXlZZnJjd1VPYTlPdzlLTXI4VUpuVGI?oc=5",
+      "subscription": true
+    },
+    {
+      "category": "market",
+      "category_label": "GOLD MARKET",
+      "headline": "Top Economists See Bigger India Rate Hike on Growth, Inflation - Bloomberg.com",
+      "source": "Bloomberg.com",
+      "published_at": "2026-12-01T10:37:38+00:00",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWUNTdHI2WTNkbzQyYVFSN2k4RV9XMDJUNWw2NGd5WlVoVXJiUDl1Z3NHRkJLWFMzZjNVVTVfN2lBQ2ZXajN0UlJkdWstcUt6dU9nR2llWEFiRnJfZ1FMc3UyYU1uTnZLUDFFT29CN1pBbW44cldhOGsxVUlUZXU4LUlsYlpncEJKVFBjc3NCTjJ3Y0pIeGpMcURpTHhEa1RSYXI1dk9RT1cwa0c3am9BQkxR?oc=5",
       "subscription": true
     },
     {
@@ -258,15 +285,6 @@
       "subscription": false
     },
     {
-      "category": "market",
-      "category_label": "GOLD MARKET",
-      "headline": "Brazil’s Job Creation Plunges as Central Bank Keep Rates High - Bloomberg.com",
-      "source": "Bloomberg.com",
-      "published_at": "2026-11-30T17:50:12+00:00",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObDk4YWtRV1lDcm81MHZ2YUMyWXVrQ1A2YzV4Z1RfMWF3UDNRekxGVWlxb2ZVM3lBeXFSOVRZbGJMTW1nMi1mSU9iaVQwRG5HbkVDUFR0RnNMcDM3c0ZSQlJ4S3FZWGdxNjVoZVBVUzRicGEydXo0MTEyUGJ1SHNCenE2cEZrZGdmUVNaUTZ1eVpzTC1ScFNjUkxUU3RzXzlnTnZnOG0zc1AzVzhPN3Q0SmF3?oc=5",
-      "subscription": true
-    },
-    {
       "category": "grading",
       "category_label": "GRADING",
       "headline": "Why Peace Dollars Deserve More Respect - CoinWeek",
@@ -275,13 +293,12 @@
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1wTUhmaWRSTGYzRWw1QW9BOUdxcGNLR3dIOTNIMk9BcFRFSGlXeHFJXzd0YVk4LXlZNGh0cTVBd1Z5OGtNUjFaSWNsSXZOMTQzR2psaXZjMjJRakxLN2U2U29kR3A5d01HNVpuTw?oc=5"
     },
     {
-      "category": "market",
-      "category_label": "GOLD MARKET",
-      "headline": "The new ECB team could quickly be tested - Financial Times",
-      "source": "Financial Times",
-      "published_at": "2026-11-29T12:11:05+00:00",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOFlxNldtODc4R0VIWnRPS1pNcFNxRmFiem5TOWEzZ1JOVVF6c1gwcHdVNEQ4RFZxTHNCdmNjeDJhWTZTWGhvRW9lQ1dlRHhqdjAyajVnSWhGbG5EanVJM0VMcWU0TERHc1N3UVN0ZnE0WC1sS2JGN3M0SHFoZThsb3M0Tnc?oc=5",
-      "subscription": true
+      "category": "grading",
+      "category_label": "GRADING",
+      "headline": "How a Recession Helped Create a $51,750 Buffalo Nickel - CoinWeek",
+      "source": "CoinWeek",
+      "published_at": "2026-11-29T18:16:05+00:00",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBzc08zVHhKaFlEdGRTWnJqbHJDdEVJTmZmY09oTzltTC04cl90bHN6R0RhaW8yOEowMzI0YU5jN2h5SVRIZnlkejNONUVDUThydTJQU1RXMWpWN3I2QmJjY3R6NXpkNmRrVUNhMnpkSWhkZDJCalVybFo0bXRXb2s?oc=5"
     },
     {
       "category": "market",
@@ -311,15 +328,6 @@
       "subscription": false
     },
     {
-      "category": "rates",
-      "category_label": "ECONOMY & RATES",
-      "headline": "Precious Metals Rally as AI Trade Revives Risk Appetite - WSJ",
-      "source": "WSJ",
-      "published_at": "2026-11-27T20:20:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORmhUS2hfSENsVnNTc1FUcmFiYjZPSndvTnpmQzVsTDktbVEtTUpPZE9oTGFhdFRkckd4Y3VUMURSeThfSVU5NGtnc2tRbzVsVmotNlVoVUhBc0ZRZ1ZsNHhaelFXbFNxRy1lTjgxbmEzQTNwVFNMT2hldC1jejN0c0VWM0NZZ3d4Vmx6RHJUdFNwTlpmUU9qT083NkVGbTBZMW0xa0hmbG1kMlBwSDRSQm13?oc=5",
-      "subscription": true
-    },
-    {
       "category": "market",
       "category_label": "GOLD MARKET",
       "headline": "Pablo Hernández de Cos wins race for ECB presidency - Financial Times",
@@ -335,14 +343,6 @@
       "source": "CoinWeek",
       "published_at": "2026-11-25T15:41:47+00:00",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWG5uVVNoUE9QTUJDRE5CaXg4YWtPMDduNnB3YTlGbVdoSVVWX1EzdzBSeEZwVjI0UlZfZ0R6bk1jTWJLT0NUSS0yQ05SdUx6UTZESXlXSjh5aXFqUHAyc0VrV0lUM1BTNFVaQ215aV90UzJtcVo3aTFHV2t6TERxNDQwRFV5TnZOdVM2TG8yWkdiOVdoN3NxUA?oc=5"
-    },
-    {
-      "category": "grading",
-      "category_label": "GRADING",
-      "headline": "Stack's Bowers Galleries' Record Shattering November 2026 Rarities Night Caps Off an Incredible Year for the Rare Coin Market - Greysheet",
-      "source": "Greysheet",
-      "published_at": "2026-11-25T08:00:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNakZLOHhqa055bEhVWm8zQ2dlYXRDNGdDQm9nWjllZDFZMW5QSFk1TE5LcEJ2ajZiN2E3d2tRYUY1QXFnTmZPejRpcDBFRUNXS3J4YlUtS0JqanNWMW9RZjNiOHFPNlQxMlRQazllMXhTVlJvSDRtc2ZaM1prcmd6ZnoybUtETUVNQjdWMUppWGd4SFI4bkxKX3c3X1BIemZNeDN4eDRYdjJyVzA1NUM0c2F5R3ppazVIU3pVX3RnOFpURFBKNmtSVDlHUGJwLTR0SGJEa0d2VkNCQVJSU0UyNnNXemc5NVh3cGwydkt0Zll4QkYw?oc=5"
     }
   ],
   "market_voices": []
