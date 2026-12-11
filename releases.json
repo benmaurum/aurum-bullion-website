@@ -2,6 +2,54 @@
   "schema": "aurum.releases.v1",
   "articles": [
     {
+      "id": "AB-MV-20261211-LONDON-TRIAL",
+      "slug": "city-views-london-gold-proof-trial-piece",
+      "status": "published",
+      "title": "London in gold: the two words that change an auction comparison",
+      "description": "A Royal Mint auction lot looks like a match for the 2022 City Views London two-ounce gold proof. Two small marks explain why it belongs in a separate entry.",
+      "category": "Educational analysis",
+      "byline": "Eleanor Vale, Aurum Correspondent",
+      "published_at": "2026-12-11T07:00:08Z",
+      "modified_at": "2026-12-11T07:00:08Z",
+      "image": "/2022%20City%20Views%20London%20UK%202oz%20Gold%20Proof_Reverse.jpg",
+      "image_alt": "Reverse of the 2022 City Views London UK two-ounce gold proof coin",
+      "image_caption": "The standard issue from Aurum’s catalogue. The auction trial piece is not pictured.",
+      "sections": [
+        {
+          "text": "Lot 106 in The Royal Mint’s auction on 11 February 2024 looks a promising place to start if you own a 2022 City Views London two-ounce gold proof. The year, city, metal, weight and finish all match. Then you reach the last two words of the catalogue heading: ‘Trial Piece’."
+        },
+        {
+          "heading": "A closer look at the skyline",
+          "text": "The London view draws on the work of Wenceslaus Hollar and shows the city before the Great Fire of 1666. It is the part of the design that makes the piece easy to recognise. For a collector trying to identify what changed hands, the smaller details matter more."
+        },
+        {
+          "text": "The Mint recorded a hallmark and a special trial mark on lot 106. It also cautioned that pieces used in production could show signs of that work. A proof finish tells you how carefully the surfaces were prepared. It cannot tell you what happened to them afterwards."
+        },
+        {
+          "heading": "Which entry belongs in your records?",
+          "text": "The Mint lists the UK two-ounce gold proof coin as a £200 denomination weighing 62.42 grams and measuring 40 millimetres across. Those figures make a useful first check against a seller’s description. They leave open the question of whether an auction result belongs alongside your coin."
+        },
+        {
+          "text": "At Aurum, we would keep the trial piece in a separate line of the collection record. Save the lot number, the full description and a close photograph of the marks. If the coin you are considering is independently graded, check the issue named on its holder before comparing grades."
+        },
+        {
+          "text": "Cover the skyline in the photograph for a moment. What can the seller show you that identifies this particular piece?"
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Royal Mint, lot 106",
+          "url": "https://auction.royalmint.com/lot-details/index/catalog/46/lot/3602/City-Views-London-2022-2oz-Gold-Proof-Trial-Piece?url=%2Fauctions%2Fcatalog%2Fid%2F46%3Fpage%3D2",
+          "note": "Auction of 11 February 2024. Trial marks and condition note. Checked 11 December 2026."
+        },
+        {
+          "name": "The Royal Mint, City Views London 2022",
+          "url": "https://www.royalmint.com/city-views/london/london-2022-2oz-gold-proof-coin/",
+          "note": "Design and two-ounce gold proof specification. Checked 11 December 2026."
+        }
+      ]
+    },
+    {
       "id": "AB-MV-20261130-1937-PROOF-LOTS",
       "slug": "1937-gold-proof-set-and-half-sovereign-auction",
       "status": "published",
