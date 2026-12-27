@@ -1,24 +1,65 @@
 {
-  "updated_at": "2026-12-27T14:33:51.565042+00:00",
+  "updated_at": "2026-12-27T19:41:09.474420+00:00",
   "timezone_display": "Europe/London",
   "target_per_category_per_day": 2,
   "stories": [
     {
       "category": "breaking",
       "category_label": "BREAKING NEWS",
-      "headline": "Israel's central bank governor Amir Yaron announces his resignation - Reuters",
+      "headline": "Israel's central bank governor to step down early in March after eight years - Reuters",
       "source": "Reuters",
-      "published_at": "2026-12-27T13:41:37+00:00",
+      "published_at": "2026-12-27T16:45:43+00:00",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTThmc2ZfRFFUeHhhR01pbnRjRTVDOGxyUkp0bmROUEJZWlBWaVczbTZhb3hUZ0txVnRIa2lQZHNfWVE5T2laNXFsNnhiU2x3WXNrdU1wbEZPcHZjLU1OS05Nem1MVHU1ZGNDRU5tdmdjZks0X2tGSGlOZkhCRG1VaDJhZWlJdHVhdVJEZ3JxX1ZNMVp5OWdpeVQ4cTBSMGt4MDlCT0Vuaw?oc=5",
       "subscription": false
     },
     {
       "category": "breaking",
       "category_label": "BREAKING NEWS",
+      "headline": "Gold and Silver – The great buy window - FXStreet",
+      "source": "FXStreet",
+      "published_at": "2026-12-27T16:37:59+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQkNwa0Q3bEVRTnRiTFktbGlRZ2VuM3ItMDZYMXBLWlZQUnNCcG9PcVBnLVJnbC0xM1pvMzRNRTRqS1pvX3pMZHBmRzBFQXZHcHFJQ1F2TjE0clE3Uk0xbm5RLVBnRFdTNzNSX21QMVEtdERYZG5qUnV0MTVkc1lBRlNiQjNqRkJ1SWc0?oc=5"
+    },
+    {
+      "category": "rates",
+      "category_label": "ECONOMY & RATES",
+      "headline": "Global house prices falling - but Italy bucks EU trend over last 15 years - Yahoo Finance UK",
+      "source": "Yahoo Finance UK",
+      "published_at": "2026-12-27T14:58:07+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTm5LMzdCOXNnUTVVeVZkOUgtbmd0NGdQazQ2c3pTWWNvR1ZCZlFCTWlMbEhmTlY4dDVZdE9RZFhlTFFGN28zbXlrSU5TNGZKYkNVTmNudXdmdmc1SXhDUV9tQkpXWFB1ZmpNREF6VHp2VzhPZmNLaUVpYVNBZHlQNElnbm9VVmlQeVE?oc=5"
+    },
+    {
+      "category": "market",
+      "category_label": "GOLD MARKET",
+      "headline": "Gold price prediction: Bullion experts project rates for New Year, 2027 - The Economic Times",
+      "source": "The Economic Times",
+      "published_at": "2026-12-27T14:30:37+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOR3B3b2d4TzJrOEowYnNHdUxhZTF0NHNpQnVENG5fRWtVV1pLM3hwN1o0U2J3Nm81UjZlNk9idkFpRG5Ja0xaU3NyMFgtTXZVWGk3cnhOUHc0cVJMYjBqNnVOeUtXczB1ZUZGcGtJTVBINFdvUG96Zm5OUndUWDZtY0M5X3pUSTNwZDdSX1JaUWxrZTdIUmpmbUl2aDhYd2txNExxcjRCRDViMGpybkZpcHFXbWxBYm92M0FxWVd4OElaQk1NN1hDaDhZSXBTcWhCVzZLcdIB2gFBVV95cUxPOENidWVLX3RyWk9tLUFXZnNQdGl3LW93X3llOWd5aURUZThGOVRVWEl4WkhlQlJJOVl3VFVveXF3UTBaNnhueXpVNk55SzJ6UldDS09jZWhBbFp2VTN1WWljWm1temlQSlBPbG5KWXl0LXdpOXl4WmhveEJuM3lCc2I1bGlXbW9lMnd1ZU5rNlZ4WlVQaVYtbDJFSlpWQk14bGhleHl2MDVTVnRndUlRNkU1MkFxU0thUGpCNVdEXzVLQ016T3o2SkFnWFloMmVpMi16REN1U2JKQQ?oc=5"
+    },
+    {
+      "category": "rates",
+      "category_label": "ECONOMY & RATES",
+      "headline": "Venezuela could be one of Donald Trump’s greatest foreign triumphs - The Economist",
+      "source": "The Economist",
+      "published_at": "2026-12-27T14:01:53+00:00",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaEFjMGhWYlNaUEJXTE9nQ19sdlA3QWZqdEpNelRIMmMtZW9HWWU1bS15UUhOemxvZDh6R0did0tmS0FPU1pSU1FuQ0FjOWFPbVpRal91Q1lfNHpiOFA5ajNMc0JRUWFvNWEwdGNtT0ZJbTNFYUZPeWstU1BocVY3bU5Vc01ia2FLcnJyMkphdDg1eXdZYllBY0tPTWYzX3pRbHNGQloydFFnRHY5V3Z3M3VQQlJydw?oc=5",
+      "subscription": true
+    },
+    {
+      "category": "market",
+      "category_label": "GOLD MARKET",
       "headline": "Gold Price Forecast: Gold, silver prices likely to remain volatile this week amid thin holiday trading - The Times of India",
       "source": "The Times of India",
       "published_at": "2026-12-27T12:41:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNYWQ3OGlTamtKQWhWTTJfcmFvVWw0MmgzUFZQdnNfaFNjNkZHSjJfWXZFbjdoMkxzbkFGMWthRnRGV0RSZTl4Z3pMaldKU191UHhuQTZZNjdCbG1CdWhZTVFPVDREd3lRRmtObEVqRk5IeUhIRk5qWURybkVFNVFIOFljX0lvRFlienU2bVBBcnF0OG56aXB2b2VnaFdPNzAyclFvN3A2dVpkanFKVTZoQ2VVWk1qRFhyWnVLRkFDdjZ5N0ZkZTFOMGRQQ2Z6eFlHZm04aHh3dUt0UXdjV2VVanNuZVpqM2h2NV9iREFTNzVXMk1MX2V2MFd3?oc=5"
+    },
+    {
+      "category": "central",
+      "category_label": "CENTRAL BANKS",
+      "headline": "Why Wall Street’s Gold Prediction Went Wrong in 2026 - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "published_at": "2026-12-27T12:11:34+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQjVZRElFZFVESGRvcGVQZ242eHAyVGtSMjJtZWFEZGtOTExPdUhiLWkwWGtmMzFQU19tNFI2RnBPeGpobFhRZUJfTElOYjlhNm10X0x6c2RCalZVeDNYNlljX0RfS1pBU095RU9obThaTDIwcURpaFlFeWNVZkVicnZVZ3E2dndJc0cxNkdqck5yUnFvZDJqNkxmTTZXT0NVcWVF?oc=5"
     },
     {
       "category": "geo",
@@ -33,7 +74,7 @@
       "category_label": "GOLD ETFs",
       "headline": "Gold Heads for Its Worst Year Since 2013: What Drove the 2026 Drop - Admirals",
       "source": "Admirals",
-      "published_at": "2026-12-27T11:56:07+00:00",
+      "published_at": "2026-12-27T12:05:34+00:00",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWEpYdC1sTmllNnlWZTRmdGdnTkJXT0NyWl8xZkRpX1pLTmZNc1pIR3Z3UTBoV0dIR3B3a0V1T1hZNHdmbF9VdWVpVUt0Z19mMFhDVzUxRjZVNlVVa01FM3g5VEIwRnNoR0JVNkRDemhkWHBCcFJlMVVHSnhoMmVJa3B3?oc=5"
     },
     {
@@ -43,14 +84,6 @@
       "source": "Livemint",
       "published_at": "2026-12-27T11:40:18+00:00",
       "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQellRVDV3Qmo1ZmtqS1lDUGwtWHZ5YXlRai1COXM4a1FJTUNUNDhYbDFoN3lPXy1QSHIwcXExYTNQdTN3am1Uc1JVMjhMWEZUY1hnOURkb2dOVkJLNWRLa21YbU5hQXJORk0zWVR4V2Z6c0d2Y0poaTZyOUY0T0EweDg4SG9qeHJLVE1BeExaV3gxRlVfc0hrRlNBc2JiVkt0VERzYTJOX0t2V1d6dnpDb180U1YzdHdnZ25nNkxGcWo2Vm1SU2FsX1I1YUstTllzMzRUeGVIX3ltbHVSOHdTNnVmc0lSWGNPVlp4TE5RZWZoZFJ0amN3N0lHMXBJZjBqaEZEazlCMEhtZ9IBjwJBVV95cUxQdHMyV1VjQVRrb3d5aGVLNC0xZ3JtbmJiTkFmVU9TWloxejgxSkFMb0ZsT1J2Wk1XbXlKSG5WR2xJclhlZ1ByT0N2bko1dFVma2ZTODBSQUgyWWRsUml3Wk9KWEIydDdYaGhTYW9CUFJKQVQyZlJqM1FNX3FJT2lJTnZZZzRDaFJyT2VhM3hvUlhmdzJ4cUpONHBnN3lkbkVUa21lMElOd3JKczNUQ09Ba0FtR0lDZXowa1pmQ2xHbmNLZjJrdFBlV0FOZ0dROGJJSnJlZlFLOV9yZS04UVdzc0o0bE9QV1lUQUE4LUh5c2Z4Ul80NjhFMHI3dnhUREtTZ0s0WGFERlZnaGxSUVJn?oc=5"
-    },
-    {
-      "category": "rates",
-      "category_label": "ECONOMY & RATES",
-      "headline": "Egyptian Gold Falls 2.8% in a Week as Local Premium Shrinks - Sada Elbalad English",
-      "source": "Sada Elbalad English",
-      "published_at": "2026-12-27T11:04:25+00:00",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBIUFB1eV81WlkteXJtSzgyLXJ6LWpfQTdEWkVTSDAwbUJuT3Vyb1BZQ05Da082ZUtnLWtxMmN5SzJPUm0xQm0wTXVKR0hmYVJjbXVrS0w5Ui1QWThJOERyNENaeDZxVm9jaUNwcVZicjNMaS1wVG5lN3BsZVM2b28?oc=5"
     },
     {
       "category": "breaking",
@@ -63,17 +96,9 @@
     {
       "category": "market",
       "category_label": "GOLD MARKET",
-      "headline": "Gold, silver price prediction forecast 2027: Experts forecast rates for New Year as bullion rises before 2026 ends - Livemint",
-      "source": "Livemint",
-      "published_at": "2026-12-27T05:01:47+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNdXloN3UzWGs3UnJscVRpV2FEWkFpNFc3bHpFYTNJaEZJQzN4TkRhQXRPYU4wWUhKWXhPMHRzcThZQUVTUFhVNGVNVzBxbWdESXJuOUlUa2NmdldzNjFYaG9xSDlYdmY5Q3lFQkRBenJQbGNocWtZdjJkTWliS29OMEZscmNocEpEQk9FOXo2MnAweW9PMWFLeU15QlVqWTFVZHVHdzI1YVV4NUZhanJOay1QaG9pc3pTUXZkckRHekFJWm1XTW52UFMyNjVuV252SmM4VVlRVVk4MEZtc2s1MFZ0MW5KcTZKZURwRWh5a0RqLTZMWjRad0pEVjVyVjRRVk5PTUhkb0dyczjSAZACQVVfeXFMT3VjWU5LLXZHbmh3a0Vqc1AyQTBRbDVJOWI5R3l1bDhVVXo4MHJfUy1WZFdkMW11VmV4RHpHLWVTZ0tYSC1JU3lfV0E5UzdoSy1xVXE2VHcySlRReUJnX3NtWWQxR3VPTGZuS2YyZkhjLTk4YU1zOExpeC1PeU14X2Y4cUN1cENyRWlYN25sZmdwcFZFSDNvZ0dyVFFEckU1X3hSM29uVkt6SzVzeEhKMEJ1eFVRYTRGNHRWY1BhMGJ2NjlCV2RyMkE4OGRrVXBSYkU5NmxBaGFRSW9XcnJOdHdyd25Dc0xvcmI2cU5KX1EzeGpnbTJrWjJrdmRySXhUVXdyTHdIUFJGa1ZzU19MS2s?oc=5"
-    },
-    {
-      "category": "market",
-      "category_label": "GOLD MARKET",
       "headline": "New ECB president faces ‘baptism of fire’ over public debt and inflation - Financial Times",
       "source": "Financial Times",
-      "published_at": "2026-12-27T05:00:20+00:00",
+      "published_at": "2026-12-27T05:01:47+00:00",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWUpLdnJCbm5kWEJpWnJzTGkzcHR5eERZclVhYndhc2NNSmxzOVRqYnFyQ2IzYnFVcHN1RlA1MzRteVR4SUcyZlpUd3BaMVZDWnlrRl95X1NTTUJYSjREbGVxU0lPZThoeVFWSnYyRGV0UFIwdGR5eHlJbjkyUkJMU29VVzY?oc=5",
       "subscription": true
     },
@@ -105,35 +130,10 @@
     {
       "category": "geo",
       "category_label": "GEOPOLITICS",
-      "headline": "Gold to bounce back in 2027 after record selloff: FT survey - Seeking Alpha",
-      "source": "Seeking Alpha",
-      "published_at": "2026-12-26T19:25:10+00:00",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbjY3LTVJTml3S3BrcmhEM0N2T1B2QUFvYmlTdTBoUkpUb0lnM3UxaGdWeU0zdTl5R3FianNCbGNNZy1YVV8yNGFjQjNfeUdlT0RvbG1Xek0zdDFyTG5UTW1Wa19KaUJMd1lBc3hydTd0RS1sNVhMMGZLem81MzE4a3BuMzFvMUZlM2V4NGdSQQ?oc=5"
-    },
-    {
-      "category": "central",
-      "category_label": "CENTRAL BANKS",
-      "headline": "Gold reserves by country: Top 20 countries with the most gold in 2026 - Equiti Global",
-      "source": "Equiti Global",
-      "published_at": "2026-12-26T19:04:20+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPd1ZnQU5Ta3ZLRnBDV3FaV0UyTXpfX3cxb0I1bUQxOXVDeFpiQmsxOHZXZmVHd1hFSmJPN2xrNldfSE1yR2loZW44LWdweWJJem1SMGJDTGcwRmxwREpYWEhzMWNPdEd0aHdWY3ZQQ181ZGV6QlVfMy1nZXozUTNydy0tRUlyeC14?oc=5"
-    },
-    {
-      "category": "market",
-      "category_label": "GOLD MARKET",
-      "headline": "Gold prices in Egypt fall EGP 180 in one week: Gold Bullion - Daily News Egypt",
-      "source": "Daily News Egypt",
-      "published_at": "2026-12-26T17:12:02+00:00",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZXBUbGhLaHllNlU0QV9rWmctZ1FCOG9LN2hoTkNDTXRmZllwSlZmVFpmY0JweFhOSGd0VDNtM3g4Y2xzUmQxUTVpejZ3VzM0MEN3SDhHWjBZWVUyaU83MzYxQXNvN1NwWERyZEtKbGNEOTEwcEVJZnlVQ1ZnVk9ERUszSzRaU1RwMmxSS0lCNlhGQklRQjBidUFaQWFVdw?oc=5"
-    },
-    {
-      "category": "breaking",
-      "category_label": "BREAKING NEWS",
-      "headline": "Pakistan shuts down Al Jazeera operations over Barrick mine attack coverage - Reuters",
-      "source": "Reuters",
-      "published_at": "2026-12-26T11:28:46+00:00",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWlpPY2NjTjI1OXlKR0Rack5HWmVaUVhIajhkNWNabkQ1Ull3dmdQUnFFZTI3SHQxanExZ3dqaVR1amo3WkhDcWVUM0NVbGYtTEwwT19zWlF0TU9PNGpGYm01T2x3SHlsX29vUmcydnlUSW1KQjZuZEpqVDFUX2daRmV1NHRCNjhxQk5VZk9QcVQyTV9KYzFGcUFRbzJhWVNmS0NOaFJ3WEFBNUVpcVNrZ25hbUVfTlBDaGNuQ3k0dER3cDltbWZCT2FDMUxCZTg?oc=5",
-      "subscription": false
+      "headline": "The Gold Is Holding $4,400 But CPI Could Trigger the Next Bi - Bybit",
+      "source": "Bybit",
+      "published_at": "2026-12-26T22:58:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5EYnA1NzMyQ2tmWEhUZVYzaWxqcjlsdEVpM3VxckJoQjZTUEt6b1BMaFFsYThicV9Nc3hSZE4wTmtMQ0FpVlhnYThpbWh1aVZpVjFJZjlHWG11MVZtWFo0Y3ZsTWJnTk9OQzI0?oc=5"
     },
     {
       "category": "market",
@@ -143,6 +143,15 @@
       "published_at": "2026-12-25T14:00:08+00:00",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPS2V4aGo2SW9JNWNORkhMcElHS09BdlFqZEhIa3NLSWE5SWcwZDlINXV3c2h4YkJvYVBSTXlHbDQyUkF6U3JrU3pYemlldk10OGlGX1k0UVYzbmo4a2t1cXJyaEo2Z3RNOXk0dUlGR1BJY2c2MU1iRzIyYmVtM1Q5U0d5UlU?oc=5",
       "subscription": true
+    },
+    {
+      "category": "breaking",
+      "category_label": "BREAKING NEWS",
+      "headline": "China's central bank vows to maintain financial market stability - Reuters",
+      "source": "Reuters",
+      "published_at": "2026-12-25T11:06:20+00:00",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPclh6eXhEMjI4eUl0NWZWUktpUVN0akdhNjhiTnA0RVhPYXZlWURZUHlSSkI4NGdvMDhYbngxb1pMSVdqMl9MWFl1NmppdHQycnJzMFp3dkNrZHhoZXFYTE5WbDdrNlVsTkhhUzdsSUdrZkFGUUZZZ1cyUzRILXFRSXdaeWlOMzFmbkJnWVBRa2tGaFpPa1pRVlgzMmtMdmRlUVdOVA?oc=5",
+      "subscription": false
     },
     {
       "category": "market",
@@ -165,10 +174,28 @@
     {
       "category": "market",
       "category_label": "GOLD MARKET",
+      "headline": "Anglo American CEO faces Chile prosecutors over Los Bronces - Mining.com",
+      "source": "Mining.com",
+      "published_at": "2026-12-24T21:32:13+00:00",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNXpMcVBqclluZTZaRGRBTklyUHVyTExmWXZIczBKZTdDT3FVX3AwNWo2YXU1Y3NuY1RtMUNOX2ZLTFpQOVpWMFYtSU9VNm9yREM3eXZaMUl6MW55emNjekJSbDlQWG9ScEZXOGpZWXlGUnZWcExQdHM5TWd3bXQxVnNlcw?oc=5",
+      "subscription": false
+    },
+    {
+      "category": "market",
+      "category_label": "GOLD MARKET",
       "headline": "Retail traders see gold as top metal in 2027, Wall Street experts see potential for silver, with platinum and copper under pressure - Kitco",
       "source": "Kitco",
       "published_at": "2026-12-24T21:01:43+00:00",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMWF5T002emxFRnJ4dlNTT3haVXB5Z3BuQk5LLUVkbFBpYnhET1JsWExKeTdkN3M4LUhPd0xkb2JKX0ZhSEZQTlNQQm9uc1RmRFZ3Mnh1T01yM1U1NENkY1RyZ0FHUjBFRGNoeTZmSlVSeUFrd0ZNVzh5Z09WVWlaNklxbVBITGxhRU0wOTZxbEV1NkZWZlNiM0U1RVpYdDhINmpyU2dFbzBnMkZ1LXZVT2NoSFVJdXpnX3c?oc=5",
+      "subscription": false
+    },
+    {
+      "category": "market",
+      "category_label": "GOLD MARKET",
+      "headline": "Gold looks to Fed minutes, jobless claims for direction in holiday-shortened week - Kitco",
+      "source": "Kitco",
+      "published_at": "2026-12-24T20:09:25+00:00",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTUpqX05ZVmFkZ3YyUE5BbWRhbkxPMVRJaHFxVW1hbEt0Zk1lbTk4ZGMxeUlac2IteFo4SlZHei12S2dZREw5SVpBTDVPQ3JnXzVRWWYwTmVpZ0g1d3dSdWhsaTEtWkp1YThacWJldXFfaGVGSnh5QjNCbUtIVmozTnZ1UGZPXzJIY3ROSm85QnVuM01CdGZBcmxYc2RSU1VWeUYwRE9ISklFYW56TF9Ra29nejhRamM?oc=5",
       "subscription": false
     },
     {
@@ -219,29 +246,11 @@
     {
       "category": "market",
       "category_label": "GOLD MARKET",
-      "headline": "Gold will rally on currency debasement, silver set to outperform, PGM prices could rebound on supply dip – Sprott’s McIntyre - Kitco",
-      "source": "Kitco",
-      "published_at": "2026-12-23T20:58:04+00:00",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcGVWeUw1OWhfNzFPMHYybjlhcFNrQmo2TkEzeEtpNjMyeXFwRFI2RmRNMzU0cUd6VnZpdC0tbUxzSGJ1RjVycmpRTXNITW41dk5HV2VadEdkbnRMSDVKWklsOVZQMlBma2UyNXlUQk1KOXJhbWt1V1pCRFNncFhiWWRXM2lDcVBzTzNURVRrMU56N3VDdUg5d1h0ZWc5LUNiUW5maTNWM1JobWtQOVNQWTRuM2pSeGoxTVcwRg?oc=5",
-      "subscription": false
-    },
-    {
-      "category": "market",
-      "category_label": "GOLD MARKET",
       "headline": "Serbia Students Propose Ex-Central Bank Chief as Prime Minister - Bloomberg.com",
       "source": "Bloomberg.com",
       "published_at": "2026-12-23T16:50:08+00:00",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMFVMb3ZrV3pxdWNobmd2cUVJdUFBNmI3a1YtbVp3NlFKbDBuUG9OWnRNWjBlU2hkNURMRldRSDJ3el9CSS01Y0p6RlNyazhjYzQzZXhqOFh3elBJdUVrMUdFMjhBbl9xZkdBTUx3NTZaVkNGOGtBRjJBVjc4VXdZdTRBQWtLN2JjeXBkaTJXd0RTN0R0LXhFSlZ2YUNwWnMwbFd4V29vQUFzejFsZUljX0RR?oc=5",
       "subscription": true
-    },
-    {
-      "category": "market",
-      "category_label": "GOLD MARKET",
-      "headline": "Anglo American CEO faces Chile prosecutors over Los Bronces - Mining.com",
-      "source": "Mining.com",
-      "published_at": "2026-12-23T16:42:58+00:00",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNXpMcVBqclluZTZaRGRBTklyUHVyTExmWXZIczBKZTdDT3FVX3AwNWo2YXU1Y3NuY1RtMUNOX2ZLTFpQOVpWMFYtSU9VNm9yREM3eXZaMUl6MW55emNjekJSbDlQWG9ScEZXOGpZWXlGUnZWcExQdHM5TWd3bXQxVnNlcw?oc=5",
-      "subscription": false
     },
     {
       "category": "mint",
@@ -310,15 +319,6 @@
       "source": "BBC",
       "published_at": "2026-12-21T12:21:30+00:00",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1IZTJVYTl4dDliUXZjZWJ3M0wyTmNfMUY3eE1ZNURkd0lhWTl4Z2kxQTBybUNTWlhVVURfVGV0WktQU09Lejl3WDlLVE1LTGUwX2NzTlpUWTFZemc?oc=5"
-    },
-    {
-      "category": "rates",
-      "category_label": "ECONOMY & RATES",
-      "headline": "Which economy did best in 2026? - The Economist",
-      "source": "The Economist",
-      "published_at": "2026-12-20T15:56:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPenZ1Vkp6X0gzZEZWNDNqMk1PSnYxRnpDT1VqRzh0YVN6Q2ZVTGFSY0JEeU5jN000aUJDaXpoUU5lenhoTm1SN1FOMmxrNHQydnNycHJkV055d3NibTl2X0dNVXY3OTFmY2Q2eFdEdThLR0ZQUk5CU1FBN3I5RTE1SllMMGtTQXQtd1N3ZjZ3ZW1jN2c?oc=5",
-      "subscription": true
     }
   ],
   "market_voices": []
